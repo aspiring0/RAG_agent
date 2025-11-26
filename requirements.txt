@@ -1,0 +1,30 @@
+# ============ 核心AI框架 ============
+langgraph==0.2.34
+langchain==0.3.7
+langchain-openai==0.2.8
+langchain-community==0.3.7
+langchain-core==0.3.19
+
+# ============ API框架 ============
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.2
+pydantic-settings==2.6.1
+python-multipart==0.0.19
+
+# ============ 向量数据库 ============
+qdrant-client==1.12.1
+
+# ============ 文档处理 ============
+pypdf==5.1.0
+python-docx==1.1.2
+
+# ============ Embedding模型 ============
+sentence-transformers==3.3.1
+
+# ============ 工具库 ============
+python-dotenv==1.0.1
+requests==2.32.3
+
+# ============ 监控工具 ============
+langsmith>=0.1.125,<0.2.0
